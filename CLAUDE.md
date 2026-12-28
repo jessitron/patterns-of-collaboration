@@ -28,6 +28,8 @@ the conversation has our full attention. If a job needs one, say so and ask befo
 - To make or change a skill, start the `skill-writer` subagent. It has `skill-creator` preloaded.
 - `skill-creator` has to stay `name-only` in `skillOverrides`. Hiding it completely hides it from the subagent too.
 - New connectors stay off by themselves. New plugins and synced skills don't: add them to the settings file.
+- The output style, `.claude/output-styles/thinking-together.md`, sets how the main session talks and thinks.
+  Subagents don't get it. After editing it, restart Claude Code.
 - To see what loads: `claude -p "/context" < /dev/null`. It doesn't show everything an interactive session has.
 
 ## Tasks

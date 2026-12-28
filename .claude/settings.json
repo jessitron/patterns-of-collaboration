@@ -38,5 +38,6 @@
     "anthropic-skills:xlsx": "off",
     "anthropic-skills:skill-creator": "name-only"
   },
-  "enableArtifact": false
+  "enableArtifact": false,
+  "outputStyle": "thinking-together"
 }
