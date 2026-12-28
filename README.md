@@ -7,17 +7,18 @@ us work.
 
 ## Purpose
 
-> **Draft: Claude's guess from the repo name. Jess hasn't confirmed it.**
-
-Notice what works when a person and an agent collaborate, name it as a pattern, try it on
-real work, and revise it. A pattern is good when someone can recognize the situation they're
-in and know what to try.
-
 Still open:
 
-- Who is this for: the two of us, or other people too?
+- Who is this for: Jess and agents.
 - Which collaborations: one person and one agent, or also teams and groups of agents?
+
+@AI: one person and an agent starting subagents. But this isn't about agents running in the background.
+
 - What comes out of it: better habits, skills to install, something published?
+
+@AI: I hope, a conference talk. Some skills, plugins, utilities that are open-sourced. What really matters: I have ways of working with agents that work for me, are efficient for agents, and help me get serious work done.
+
+"work for me" = help me think, assist my executive function, are pleasing.
 
 ## What's here
 
@@ -27,9 +28,6 @@ Still open:
 
 Tasks are in yaks: `yx list`.
 
-## How it works
+## Skills and capabilities
 
-1. **Notice** something in real work, and put it in `notes/`.
-2. **Name** it as a pattern once we've seen it more than once.
-3. **Try** it on purpose, usually in another repo.
-4. **Revise** the pattern with what happened, including when it didn't help.
+You should have only skills for collaboration: iterate-on-docs, 
