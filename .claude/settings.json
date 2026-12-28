@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "enabledPlugins": {
+    "iterate-on-docs@iterate-on-docs": true,
+    "honeycomb@claude-plugins-official": false,
+    "ruby-lsp@claude-plugins-official": false,
+    "honeycomb-slides@synced": false,
+    "continuous-feedback-coach@synced": false,
+    "cc-plugin-plugin-authoring@builtin": false
+  },
+  "disableClaudeAiConnectors": true,
+  "deniedMcpServers": [
+    {
+      "serverName": "honeycomb"
+    },
+    {
+      "serverName": "claude-artifacts"
+    },
+    {
+      "serverName": "easel"
+    }
+  ],
+  "disableBundledSkills": true,
+  "skillOverrides": {
+    "honeycomb-events-api": "off",
+    "honeycomb-whoami": "off",
+    "anthropic-skills:built-in-browser": "off",
+    "anthropic-skills:chrome-browser": "off",
+    "anthropic-skills:computer-use": "off",
+    "anthropic-skills:deep-research": "off",
+    "anthropic-skills:docs": "off",
+    "anthropic-skills:docx": "off",
+    "anthropic-skills:google-workspace": "off",
+    "anthropic-skills:import-memory": "off",
+    "anthropic-skills:morning": "off",
+    "anthropic-skills:pdf": "off",
+    "anthropic-skills:pptx": "off",
+    "anthropic-skills:xlsx": "off",
+    "anthropic-skills:skill-creator": "name-only"
+  },
+  "enableArtifact": false
+}
